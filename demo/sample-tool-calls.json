@@ -1,0 +1,11 @@
+{
+  "get_version": {
+    "pod_name": "kmesh-a"
+  },
+  "get_daemon_health": {
+    "pod_name": "kmesh-a"
+  },
+  "list_daemon_pods": {
+    "namespace": "kmesh-system"
+  }
+}
